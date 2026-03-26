@@ -1,0 +1,29 @@
+// ===================== checkout.html =====================
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Payment</h1>
+<form onsubmit="return payNow()">
+<input type="text" placeholder="Card Number" required><br>
+<input type="text" placeholder="Expiry" required><br>
+<input type="text" placeholder="CVV" required><br>
+<button type="submit">Pay Now</button>
+</form>
+
+<script>
+function payNow(){
+    alert("Payment Successful! (Demo)");
+    localStorage.removeItem("cart");
+    window.location.href = "index.html";
+    return false;
+}
+</script>
+
+</body>
+</html>
+
